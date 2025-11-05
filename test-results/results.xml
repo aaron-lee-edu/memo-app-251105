@@ -1,0 +1,344 @@
+<testsuites id="" name="" tests="21" failures="21" skipped="0" errors="0" time="26.940586000000003">
+<testsuite name="memo-core.spec.ts" timestamp="2025-11-05T07:11:35.414Z" hostname="chromium" tests="7" failures="7" skipped="0" time="0.049" errors="0">
+<testcase name="메모장 기본 코어 기능 테스트 › 페이지 로드 및 메모 목록 표시" classname="memo-core.spec.ts" time="0.008">
+<failure message="memo-core.spec.ts:8:7 페이지 로드 및 메모 목록 표시" type="FAILURE">
+<![CDATA[  [chromium] › memo-core.spec.ts:8:7 › 메모장 기본 코어 기능 테스트 › 페이지 로드 및 메모 목록 표시 ────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\masocampus\AppData\Local\ms-playwright\chromium_headless_shell-1181\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="메모장 기본 코어 기능 테스트 › 메모 생성" classname="memo-core.spec.ts" time="0.009">
+<failure message="memo-core.spec.ts:27:7 메모 생성" type="FAILURE">
+<![CDATA[  [chromium] › memo-core.spec.ts:27:7 › 메모장 기본 코어 기능 테스트 › 메모 생성 ───────────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\masocampus\AppData\Local\ms-playwright\chromium_headless_shell-1181\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="메모장 기본 코어 기능 테스트 › 메모 검색" classname="memo-core.spec.ts" time="0.006">
+<failure message="memo-core.spec.ts:66:7 메모 검색" type="FAILURE">
+<![CDATA[  [chromium] › memo-core.spec.ts:66:7 › 메모장 기본 코어 기능 테스트 › 메모 검색 ───────────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\masocampus\AppData\Local\ms-playwright\chromium_headless_shell-1181\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="메모장 기본 코어 기능 테스트 › 메모 상세 보기" classname="memo-core.spec.ts" time="0.006">
+<failure message="memo-core.spec.ts:82:7 메모 상세 보기" type="FAILURE">
+<![CDATA[  [chromium] › memo-core.spec.ts:82:7 › 메모장 기본 코어 기능 테스트 › 메모 상세 보기 ────────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\masocampus\AppData\Local\ms-playwright\chromium_headless_shell-1181\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="메모장 기본 코어 기능 테스트 › 메모 수정" classname="memo-core.spec.ts" time="0.008">
+<failure message="memo-core.spec.ts:100:7 메모 수정" type="FAILURE">
+<![CDATA[  [chromium] › memo-core.spec.ts:100:7 › 메모장 기본 코어 기능 테스트 › 메모 수정 ──────────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\masocampus\AppData\Local\ms-playwright\chromium_headless_shell-1181\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="메모장 기본 코어 기능 테스트 › 메모 삭제" classname="memo-core.spec.ts" time="0.006">
+<failure message="memo-core.spec.ts:137:7 메모 삭제" type="FAILURE">
+<![CDATA[  [chromium] › memo-core.spec.ts:137:7 › 메모장 기본 코어 기능 테스트 › 메모 삭제 ──────────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\masocampus\AppData\Local\ms-playwright\chromium_headless_shell-1181\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="메모장 기본 코어 기능 테스트 › 카테고리 필터링" classname="memo-core.spec.ts" time="0.006">
+<failure message="memo-core.spec.ts:171:7 카테고리 필터링" type="FAILURE">
+<![CDATA[  [chromium] › memo-core.spec.ts:171:7 › 메모장 기본 코어 기능 테스트 › 카테고리 필터링 ───────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\masocampus\AppData\Local\ms-playwright\chromium_headless_shell-1181\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+</testsuite>
+<testsuite name="memo-core.spec.ts" timestamp="2025-11-05T07:11:35.414Z" hostname="firefox" tests="7" failures="7" skipped="0" time="0.073" errors="0">
+<testcase name="메모장 기본 코어 기능 테스트 › 페이지 로드 및 메모 목록 표시" classname="memo-core.spec.ts" time="0.006">
+<failure message="memo-core.spec.ts:8:7 페이지 로드 및 메모 목록 표시" type="FAILURE">
+<![CDATA[  [firefox] › memo-core.spec.ts:8:7 › 메모장 기본 코어 기능 테스트 › 페이지 로드 및 메모 목록 표시 ─────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\masocampus\AppData\Local\ms-playwright\firefox-1489\firefox\firefox.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="메모장 기본 코어 기능 테스트 › 메모 생성" classname="memo-core.spec.ts" time="0.008">
+<failure message="memo-core.spec.ts:27:7 메모 생성" type="FAILURE">
+<![CDATA[  [firefox] › memo-core.spec.ts:27:7 › 메모장 기본 코어 기능 테스트 › 메모 생성 ────────────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\masocampus\AppData\Local\ms-playwright\firefox-1489\firefox\firefox.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="메모장 기본 코어 기능 테스트 › 메모 검색" classname="memo-core.spec.ts" time="0.008">
+<failure message="memo-core.spec.ts:66:7 메모 검색" type="FAILURE">
+<![CDATA[  [firefox] › memo-core.spec.ts:66:7 › 메모장 기본 코어 기능 테스트 › 메모 검색 ────────────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\masocampus\AppData\Local\ms-playwright\firefox-1489\firefox\firefox.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="메모장 기본 코어 기능 테스트 › 메모 상세 보기" classname="memo-core.spec.ts" time="0.005">
+<failure message="memo-core.spec.ts:82:7 메모 상세 보기" type="FAILURE">
+<![CDATA[  [firefox] › memo-core.spec.ts:82:7 › 메모장 기본 코어 기능 테스트 › 메모 상세 보기 ─────────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\masocampus\AppData\Local\ms-playwright\firefox-1489\firefox\firefox.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="메모장 기본 코어 기능 테스트 › 메모 수정" classname="memo-core.spec.ts" time="0.006">
+<failure message="memo-core.spec.ts:100:7 메모 수정" type="FAILURE">
+<![CDATA[  [firefox] › memo-core.spec.ts:100:7 › 메모장 기본 코어 기능 테스트 › 메모 수정 ───────────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\masocampus\AppData\Local\ms-playwright\firefox-1489\firefox\firefox.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="메모장 기본 코어 기능 테스트 › 메모 삭제" classname="memo-core.spec.ts" time="0.028">
+<failure message="memo-core.spec.ts:137:7 메모 삭제" type="FAILURE">
+<![CDATA[  [firefox] › memo-core.spec.ts:137:7 › 메모장 기본 코어 기능 테스트 › 메모 삭제 ───────────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\masocampus\AppData\Local\ms-playwright\firefox-1489\firefox\firefox.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="메모장 기본 코어 기능 테스트 › 카테고리 필터링" classname="memo-core.spec.ts" time="0.012">
+<failure message="memo-core.spec.ts:171:7 카테고리 필터링" type="FAILURE">
+<![CDATA[  [firefox] › memo-core.spec.ts:171:7 › 메모장 기본 코어 기능 테스트 › 카테고리 필터링 ────────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\masocampus\AppData\Local\ms-playwright\firefox-1489\firefox\firefox.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+</testsuite>
+<testsuite name="memo-core.spec.ts" timestamp="2025-11-05T07:11:35.414Z" hostname="webkit" tests="7" failures="7" skipped="0" time="0.044" errors="0">
+<testcase name="메모장 기본 코어 기능 테스트 › 페이지 로드 및 메모 목록 표시" classname="memo-core.spec.ts" time="0.009">
+<failure message="memo-core.spec.ts:8:7 페이지 로드 및 메모 목록 표시" type="FAILURE">
+<![CDATA[  [webkit] › memo-core.spec.ts:8:7 › 메모장 기본 코어 기능 테스트 › 페이지 로드 및 메모 목록 표시 ──────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\masocampus\AppData\Local\ms-playwright\webkit-2191\Playwright.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="메모장 기본 코어 기능 테스트 › 메모 생성" classname="memo-core.spec.ts" time="0.007">
+<failure message="memo-core.spec.ts:27:7 메모 생성" type="FAILURE">
+<![CDATA[  [webkit] › memo-core.spec.ts:27:7 › 메모장 기본 코어 기능 테스트 › 메모 생성 ─────────────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\masocampus\AppData\Local\ms-playwright\webkit-2191\Playwright.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="메모장 기본 코어 기능 테스트 › 메모 검색" classname="memo-core.spec.ts" time="0.006">
+<failure message="memo-core.spec.ts:66:7 메모 검색" type="FAILURE">
+<![CDATA[  [webkit] › memo-core.spec.ts:66:7 › 메모장 기본 코어 기능 테스트 › 메모 검색 ─────────────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\masocampus\AppData\Local\ms-playwright\webkit-2191\Playwright.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="메모장 기본 코어 기능 테스트 › 메모 상세 보기" classname="memo-core.spec.ts" time="0.006">
+<failure message="memo-core.spec.ts:82:7 메모 상세 보기" type="FAILURE">
+<![CDATA[  [webkit] › memo-core.spec.ts:82:7 › 메모장 기본 코어 기능 테스트 › 메모 상세 보기 ──────────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\masocampus\AppData\Local\ms-playwright\webkit-2191\Playwright.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="메모장 기본 코어 기능 테스트 › 메모 수정" classname="memo-core.spec.ts" time="0.006">
+<failure message="memo-core.spec.ts:100:7 메모 수정" type="FAILURE">
+<![CDATA[  [webkit] › memo-core.spec.ts:100:7 › 메모장 기본 코어 기능 테스트 › 메모 수정 ────────────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\masocampus\AppData\Local\ms-playwright\webkit-2191\Playwright.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="메모장 기본 코어 기능 테스트 › 메모 삭제" classname="memo-core.spec.ts" time="0.005">
+<failure message="memo-core.spec.ts:137:7 메모 삭제" type="FAILURE">
+<![CDATA[  [webkit] › memo-core.spec.ts:137:7 › 메모장 기본 코어 기능 테스트 › 메모 삭제 ────────────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\masocampus\AppData\Local\ms-playwright\webkit-2191\Playwright.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="메모장 기본 코어 기능 테스트 › 카테고리 필터링" classname="memo-core.spec.ts" time="0.005">
+<failure message="memo-core.spec.ts:171:7 카테고리 필터링" type="FAILURE">
+<![CDATA[  [webkit] › memo-core.spec.ts:171:7 › 메모장 기본 코어 기능 테스트 › 카테고리 필터링 ─────────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\masocampus\AppData\Local\ms-playwright\webkit-2191\Playwright.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+</testsuite>
+</testsuites>
